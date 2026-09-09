@@ -8,7 +8,13 @@
     "memory",
     "yantrikdb",
     "agent-memory",
-    "persistent-memory"
+    "persistent-memory",
+    "ai-agents",
+    "clawhub",
+    "cognitive-memory",
+    "knowledge-graph",
+    "llm-memory",
+    "typescript"
   ],
   "license": "MIT",
   "author": "Pranab Sarkar (https://pranab.co.in)",
