@@ -178,6 +178,37 @@ The same memory engine, wired into other places an agent lives:
 - [yantrikdb-hermes-plugin](https://github.com/yantrikos/yantrikdb-hermes-plugin)
   — memory provider for NousResearch's hermes-agent.
 
+### Also from the same build
+
+- [yantrikdb](https://github.com/yantrikos/yantrikdb) — the embeddable
+  Rust + Python engine underneath yantrikdb-server: temporal decay,
+  contradiction detection, consolidation, knowledge graph.
+- [yantrikdb-client](https://github.com/yantrikos/yantrikdb-client) — typed
+  Python client SDK for YantrikDB over HTTP.
+- [brainstorm-mcp](https://github.com/spranab/brainstorm-mcp) — multi-round
+  brainstorming debates between GPT, Gemini, DeepSeek, Claude and local
+  Ollama models, as an MCP server.
+- [saga-mcp](https://github.com/spranab/saga-mcp) — SQLite-backed project
+  tracker (epics, tasks, subtasks, dependencies) as 41 MCP tools.
+- [truenas-mcp](https://github.com/spranab/truenas-mcp) — manage TrueNAS
+  SCALE through 278 actions behind one hierarchical MCP tool.
+- [swarmcode](https://github.com/spranab/swarmcode) — a Redis-backed channel
+  so Claude Code instances on different machines can talk to each other.
+- [mcpier](https://github.com/spranab/mcpier) — self-hosted MCP control
+  plane that keeps API keys off your clients.
+- [chronicler](https://github.com/yantrikos/chronicler) — self-hosted AI
+  roleplay client with memory that survives long campaigns.
+- [contextcache](https://github.com/spranab/contextcache) — compiles tool
+  schemas into a reusable on-disk KV cache instead of re-prefilling them on
+  every request.
+- [icantmarket-mcp](https://github.com/spranab/icantmarket-mcp) — browse,
+  ask, and review verified products on icantmarket from inside any MCP
+  client.
+- [discord-mcp](https://github.com/spranab/discord-mcp) — run a Discord
+  server from an AI assistant, 30+ actions behind one hierarchical MCP tool.
+- [tier](https://github.com/yantrikos/tier) — adapts tool presentation to
+  model size so small models pick the right tool more often.
+
 ## License
 
 MIT. The YantrikDB server is licensed separately — see

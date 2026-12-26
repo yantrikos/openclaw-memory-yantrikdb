@@ -18,7 +18,7 @@
   ],
   "license": "MIT",
   "author": "Pranab Sarkar (https://pranab.co.in)",
-  "homepage": "https://yantrikdb.com",
+  "homepage": "https://clawhub.ai/plugins/@yantrikos/openclaw-memory-yantrikdb",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/yantrikos/openclaw-memory-yantrikdb.git"
