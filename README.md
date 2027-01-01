@@ -36,6 +36,10 @@ What that buys you in practice:
 
 2. Install the plugin:
 
+   **Not yet published.** This package has no npm release yet; the
+   command below will 404 until it ships (tracked in
+   [#2](https://github.com/yantrikos/openclaw-memory-yantrikdb/issues/2)).
+
    ```bash
    openclaw plugins install npm:@yantrikos/openclaw-memory-yantrikdb
    ```
